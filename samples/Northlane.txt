@@ -1,0 +1,8 @@
+Agent: Which payment are you calling about?
+Customer: There’s £486.20 at Northlane Electronics. I’ve never bought anything from them.
+Agent: Is your card still with you?
+Customer: Yes. I also got an email saying a new device had signed in. I thought it was from when I changed my phone last week.
+Agent: Can you see anything else on your statement that you don’t recognise?
+Customer: Hang on. There’s £1.20 at Northlane at 8:41, then £2.50 at 8:44. I missed those. I only noticed the big one because it triggered a notification.
+Agent: What time was the £486.20 payment?
+Customer: 8:48 this morning. All three say online. I didn’t make any of them.

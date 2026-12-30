@@ -1,0 +1,8 @@
+Agent: You’ve flagged several payments. Were you travelling at the time?
+Customer: Yes, I was in Lisbon. The hotel payment is mine, and so is the restaurant bill. Please don’t dispute those.
+Agent: Which ones don’t you recognise?
+Customer: Four online purchases that evening. A games shop at 9:12, a clothing site at 9:16, a ticket company at 9:19 and a camera shop at 9:24.
+Agent: Were they all for large amounts?
+Customer: No, that’s the odd thing. £38, £42, £35 and £46. I spend that much quite often. But I was still sitting in the restaurant when those came through.
+Agent: Did you use any of those websites that day?
+Customer: No. I’d never heard of three of them.
