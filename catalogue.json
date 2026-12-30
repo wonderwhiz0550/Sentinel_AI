@@ -1,0 +1,10 @@
+{
+  "cust_day_since_last_failed_login": "Days since the customer\u2019s last failed login attempt, indicating potential unauthorized access attempts.",
+  "card_cnt_tran_mcc_7d": "Count of card transactions in specific merchant category codes over the last 7 days.",
+  "cust_cnt_tran_pos_30d": "Count of customer point-of-sale transactions over the last 30 days.",
+  "card_ratio_mcc_1d": "Ratio of transactions in specific merchant category codes over the last 1 day.",
+  "card_cnt_tran_night_90d": "Count of card transactions during nighttime hours over the last 90 days.",
+  "cust_day_since_last_mid": "Days since the customer\u2019s last merchant-initiated transaction.",
+  "card_cnt_tran_secure_12h": "Count of secure card transactions (e.g., 3D Secure) in the last 12 hours.",
+  "card_normed_amt_30d": "Normalized transaction amount for the card over the last 30 days."
+}
